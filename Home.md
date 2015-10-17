@@ -1,1 +1,1 @@
-Welcome to the Neo4S wiki!, here you could get how to use this library to map clases to Neo4J Nodes and Vertex
+Welcome to the Neo4S wiki!, here you could get how to use this library to map clases to Neo4J Nodes and Relationships, this library uses the [https://github.com/AnormCypher/AnormCypher](AnormCypher) for connection to the Database.
