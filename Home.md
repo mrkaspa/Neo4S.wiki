@@ -1,2 +1,1 @@
-Welcome to the Neo4S wiki!
-
+Welcome to the Neo4S wiki!, here you could get how to use this library to map clases to Neo4J Nodes and Vertex
