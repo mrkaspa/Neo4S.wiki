@@ -19,4 +19,4 @@ val node1 = MyUser("1", "Michel Perez", 27)
 node1.save()
 ```
 
-By importing the NeoNodeOperations we can use the CRUD operations on our nodes.
+By importing the NeoNodeOperations we can use the CRUD operations on our nodes. That way we can call the methods save, update, delete, deleteWithRelations, methods on the case class node.
